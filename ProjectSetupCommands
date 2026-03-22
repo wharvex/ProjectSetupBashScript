@@ -1,0 +1,8 @@
+mkdir GlobalTrade
+cd GlobalTrade
+git init
+echo "# GlobalTrade" > README.md
+git add .
+git commit -m "first commit"
+gh repo create GlobalTrade --public --source=.
+git push -u origin main
